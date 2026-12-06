@@ -1,0 +1,25 @@
+SucursalID,NombreSucursal,Pais,Region,Ciudad,Zona
+1,Sucursal Buenos Aires,Argentina,Centro,Buenos Aires,LatAm Sur
+2,Sucursal Cordoba,Argentina,Centro,Cordoba,LatAm Sur
+3,Sucursal Santa Fe,Argentina,Litoral,Santa Fe,LatAm Sur
+4,Sucursal Sao Paulo,Brasil,Sudeste,Sao Paulo,LatAm Sur
+5,Sucursal Rio de Janeiro,Brasil,Sudeste,Rio de Janeiro,LatAm Sur
+6,Sucursal Porto Alegre,Brasil,Sur,Rio Grande do Sul,LatAm Sur
+7,Sucursal Santiago,Chile,Metropolitana,Santiago,LatAm Sur
+8,Sucursal Montevideo,Uruguay,Sur,Montevideo,LatAm Sur
+9,Sucursal Asuncion,Paraguay,Oriental,Asuncion,LatAm Sur
+10,Sucursal La Paz,Bolivia,Occidente,La Paz,LatAm Sur
+11,Sucursal Santa Cruz,Bolivia,Oriente,Santa Cruz,LatAm Sur
+12,Sucursal CDMX,Mexico,Centro,Ciudad de Mexico,LatAm Norte
+13,Sucursal Guadalajara,Mexico,Occidente,Jalisco,LatAm Norte
+14,Sucursal Monterrey,Mexico,Norte,Nuevo Leon,LatAm Norte
+15,Sucursal Bogota,Colombia,Centro,Bogota,LatAm Norte
+16,Sucursal Medellin,Colombia,Antioquia,Medellin,LatAm Norte
+17,Sucursal Lima,Peru,Costa,Lima,LatAm Sur
+18,Sucursal Quito,Ecuador,Sierra,Quito,LatAm Norte
+19,Sucursal Guayaquil,Ecuador,Costa,Guayaquil,LatAm Norte
+20,Sucursal Caracas,Venezuela,Capital,Caracas,LatAm Norte
+21,Sucursal San Jose,Costa Rica,Central,San Jose,LatAm Norte
+22,Sucursal Panama,Panama,Central,Ciudad de Panama,LatAm Norte
+23,Sucursal Guatemala,Guatemala,Central,Ciudad de Guatemala,LatAm Norte
+24,Sucursal Tegucigalpa,Honduras,Central,Tegucigalpa,LatAm Norte

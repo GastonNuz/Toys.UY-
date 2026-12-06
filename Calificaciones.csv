@@ -1,0 +1,51 @@
+CalificacionID,EstudianteID,CursoID,FechaEvaluacion,Materia,Nota,Aprobado
+1,1,1,2024-03-15,Teoria,8.5,Si
+2,1,1,2024-03-22,Practica,7.8,Si
+3,1,1,2024-03-29,Evaluacion Final,8.2,Si
+4,2,6,2024-04-05,Teoria,9.1,Si
+5,2,6,2024-04-12,Practica,8.7,Si
+6,3,2,2024-02-10,Teoria,6.5,Si
+7,3,2,2024-02-17,Practica,7.2,Si
+8,3,2,2024-02-24,Evaluacion Final,6.8,Si
+9,4,31,2024-05-08,Teoria,9.3,Si
+10,4,31,2024-05-15,Practica,8.9,Si
+11,5,12,2024-03-20,Teoria,5.8,No
+12,5,12,2024-03-27,Practica,6.2,Si
+13,5,12,2024-04-03,Evaluacion Final,6.0,Si
+14,6,6,2024-06-10,Teoria,7.5,Si
+15,6,6,2024-06-17,Practica,7.9,Si
+16,7,1,2024-04-18,Teoria,8.1,Si
+17,7,1,2024-04-25,Practica,8.4,Si
+18,8,33,2024-07-05,Teoria,9.5,Si
+19,8,33,2024-07-12,Practica,9.2,Si
+20,8,33,2024-07-19,Evaluacion Final,9.0,Si
+21,9,13,2024-05-22,Teoria,7.0,Si
+22,9,13,2024-05-29,Practica,7.6,Si
+23,10,3,2024-06-15,Teoria,6.2,Si
+24,10,3,2024-06-22,Practica,5.5,No
+25,10,3,2024-06-29,Evaluacion Final,6.0,Si
+26,11,7,2024-08-10,Teoria,8.7,Si
+27,11,7,2024-08-17,Practica,8.3,Si
+28,12,34,2024-09-05,Teoria,9.0,Si
+29,12,34,2024-09-12,Practica,8.6,Si
+30,13,14,2024-07-20,Teoria,5.5,No
+31,13,14,2024-07-27,Practica,6.8,Si
+32,13,14,2024-08-03,Evaluacion Final,6.2,Si
+33,14,15,2024-10-12,Teoria,8.4,Si
+34,14,15,2024-10-19,Practica,8.8,Si
+35,15,35,2024-08-25,Teoria,7.8,Si
+36,15,35,2024-09-01,Practica,7.4,Si
+37,16,36,2024-11-08,Teoria,9.2,Si
+38,16,36,2024-11-15,Practica,8.9,Si
+39,17,8,2024-09-22,Teoria,6.8,Si
+40,17,8,2024-09-29,Practica,7.1,Si
+41,18,37,2024-12-05,Teoria,8.0,Si
+42,18,37,2024-12-12,Practica,8.5,Si
+43,19,9,2024-10-28,Teoria,7.2,Si
+44,19,9,2024-11-04,Practica,6.9,Si
+45,20,38,2025-01-10,Teoria,9.4,Si
+46,20,38,2025-01-17,Practica,9.1,Si
+47,20,38,2025-01-24,Evaluacion Final,9.3,Si
+48,21,16,2024-11-22,Teoria,8.6,Si
+49,21,16,2024-11-29,Practica,8.2,Si
+50,22,39,2025-02-14,Teoria,7.5,Si

@@ -1,0 +1,41 @@
+ClienteID,RazonSocial,TipoCliente,Sector,SucursalID,Pais,Region,Ciudad,FechaAlta,Estado
+1,Agroganadera del Sur S.A.,Empresa,Ganaderia,1,Argentina,Centro,Buenos Aires,2021-03-15,Activo
+2,Estancia La Pampa S.R.L.,Empresa,Ganaderia,2,Argentina,Centro,Cordoba,2021-05-22,Activo
+3,Frigorifico Patagonico S.A.,Empresa,Agroindustria,3,Argentina,Litoral,Santa Fe,2022-01-10,Activo
+4,Bovinos Brasil Group,Empresa,Ganaderia,4,Brasil,Sudeste,Sao Paulo,2021-08-04,Activo
+5,Lecheria Sul Ltda,Empresa,Lecheria,6,Brasil,Sur,Rio Grande do Sul,2022-02-18,Activo
+6,AgroChile Andina S.A.,Empresa,Agricultura,7,Chile,Metropolitana,Santiago,2021-11-07,Activo
+7,Ganadera Oriental S.A.,Empresa,Ganaderia,8,Uruguay,Sur,Montevideo,2022-06-12,Activo
+8,Feedlot del Pacifico S.A.S.,Empresa,Feedlot,17,Peru,Costa,Lima,2023-01-25,Activo
+9,Hacienda Bogota S.A.S.,Empresa,Mixto,15,Colombia,Centro,Bogota,2022-09-30,Activo
+10,Rancho Monterrey S.A.,Empresa,Agroindustria,14,Mexico,Norte,Nuevo Leon,2021-04-19,Activo
+11,Establo Quito S.A.,Empresa,Lecheria,18,Ecuador,Sierra,Quito,2023-03-14,Activo
+12,Lecheria Costa Rica S.A.,Empresa,Ganaderia,21,Costa Rica,Central,San Jose,2022-07-08,Activo
+13,Campo Grande Pyme S.R.L.,Pyme,Ganaderia,1,Argentina,Centro,Buenos Aires,2022-04-12,Activo
+14,Granja Los Andes S.R.L.,Pyme,Mixto,2,Argentina,Centro,Cordoba,2023-02-08,Activo
+15,Agropecuaria Litoral S.R.L.,Pyme,Agricultura,3,Argentina,Litoral,Santa Fe,2022-08-21,Activo
+16,Pecuaria Mineira Ltda,Pyme,Ganaderia,4,Brasil,Sudeste,Sao Paulo,2023-05-17,Activo
+17,Estancia Carioca Ltda,Pyme,Ganaderia,5,Brasil,Sudeste,Rio de Janeiro,2022-11-03,Activo
+18,AgroMapocho SpA,Pyme,Agricultura,7,Chile,Metropolitana,Santiago,2023-06-29,Churn
+19,Chacra Uruguaya S.R.L.,Pyme,Ganaderia,8,Uruguay,Sur,Montevideo,2022-03-11,Activo
+20,Fundo Pacifico SAC,Pyme,Mixto,17,Peru,Costa,Lima,2023-09-04,Activo
+21,AgroCusco EIRL,Pyme,Ganaderia,17,Peru,Costa,Lima,2024-01-22,Activo
+22,Hacienda Paisa Ltda,Pyme,Feedlot,16,Colombia,Antioquia,Medellin,2023-10-15,Activo
+23,Granja Queretaro S.A.,Pyme,Ganaderia,12,Mexico,Centro,Ciudad de Mexico,2022-12-05,Activo
+24,AgroVerde Panamá S.A.,Pyme,Agricultura,22,Panama,Central,Ciudad de Panama,2023-07-19,Churn
+25,Establo Guayaquil S.A.,Pyme,Lecheria,19,Ecuador,Costa,Guayaquil,2024-02-14,Activo
+26,AgroAsuncion S.R.L.,Pyme,Ganaderia,9,Paraguay,Oriental,Asuncion,2023-11-08,Activo
+27,Bovinos Santa Cruz S.R.L.,Pyme,Mixto,11,Bolivia,Oriente,Santa Cruz,2022-10-26,Activo
+28,Don Carlos - Estancia El Ombú,Emprendedor,Ganaderia,1,Argentina,Centro,Buenos Aires,2023-04-10,Activo
+29,Dona Maria - Granja La Esperanza,Emprendedor,Lecheria,2,Argentina,Centro,Cordoba,2024-01-15,Activo
+30,Sr. Joao - Sitio Boa Vista,Emprendedor,Ganaderia,6,Brasil,Sur,Rio Grande do Sul,2023-08-22,Activo
+31,Sra. Rosa - Campo Chico,Emprendedor,Ganaderia,8,Uruguay,Sur,Montevideo,2024-03-06,Activo
+32,Sr. Pedro - Fundo San Pedro,Emprendedor,Agricultura,17,Peru,Costa,Lima,2023-06-18,Churn
+33,Dona Lucia - Establo Lucia,Emprendedor,Lecheria,7,Chile,Metropolitana,Santiago,2024-05-27,Activo
+34,Sr. Miguel - Granja Michoacan,Emprendedor,Ganaderia,13,Mexico,Occidente,Jalisco,2023-12-11,Activo
+35,Sra. Carmen - Finca La Carmelita,Emprendedor,Mixto,15,Colombia,Centro,Bogota,2024-02-29,Activo
+36,Gobernacion de Cordoba,Gobierno,Sector Publico,2,Argentina,Centro,Cordoba,2021-07-14,Activo
+37,Provincia de Santa Fe,Gobierno,Sector Publico,3,Argentina,Litoral,Santa Fe,2021-09-08,Activo
+38,Ministerio de Ganaderia de Brasil,Gobierno,Sector Publico,4,Brasil,Sudeste,Sao Paulo,2022-01-30,Activo
+39,Secretaria de Agricultura de Chile,Gobierno,Sector Publico,7,Chile,Metropolitana,Santiago,2022-05-19,Activo
+40,Departamento de Antioquia,Gobierno,Sector Publico,16,Colombia,Antioquia,Medellin,2023-03-25,Activo

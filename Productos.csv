@@ -1,0 +1,51 @@
+ProductoID,Nombre,Categoria,Subcategoria,Subdivision,PrecioLista,Costo,Activo
+1,LerioTech Tractor X500,Maquinaria,Tractores,Div. Maquinaria Agricola,85000.00,55250.00,Si
+2,AgroPro Cosechadora Z200,Maquinaria,Cosechadoras,Div. Maquinaria Agricola,145000.00,94250.00,Si
+3,GanadoPlus Ordenadora A300,Maquinaria,Ordenadoras,Div. Maquinaria Agricola,12000.00,7800.00,Si
+4,RuralMax Mixer M450,Maquinaria,Mixers,Div. Maquinaria Agricola,28000.00,18200.00,Si
+5,BioVet Moledora G180,Maquinaria,Moledoras,Div. Maquinaria Agricola,9500.00,6175.00,Si
+6,TecnoCampo Desmalezadora D220,Maquinaria,Desmalezadoras,Div. Maquinaria Agricola,4200.00,2730.00,Si
+7,LerioTech Remolque R750,Maquinaria,Remolques,Div. Maquinaria Agricola,15000.00,9750.00,Si
+8,AgroPro Sembradora S400,Maquinaria,Sembradoras,Div. Maquinaria Agricola,62000.00,40300.00,Si
+9,GanadoPlus Tractor V300,Maquinaria,Tractores,Div. Maquinaria Agricola,38000.00,24700.00,Si
+10,NutriGan Cosechadora Z100,Maquinaria,Cosechadoras,Div. Maquinaria Agricola,98000.00,63700.00,No
+11,VetMax Vacuna Aftosa V01,Medicamentos,Vacunas,Div. Salud Animal,45.50,29.58,Si
+12,VetMax Vacuna Clostridial V02,Medicamentos,Vacunas,Div. Salud Animal,62.00,40.30,Si
+13,BioVet Antibiotico B12,Medicamentos,Antibioticos,Div. Salud Animal,120.00,78.00,Si
+14,LerioTech Vitamina V500,Medicamentos,Vitaminas,Div. Salud Animal,85.00,55.25,Si
+15,GanadoPlus Antiparasitario A10,Medicamentos,Antiparasitarios,Div. Salud Animal,210.00,136.50,Si
+16,BioVet Desinfectante D05,Medicamentos,Desinfectantes,Div. Salud Animal,180.00,117.00,Si
+17,VetMax Hormonal H02,Medicamentos,Hormonales,Div. Salud Animal,320.00,208.00,Si
+18,RuralMax Vacuna Neumonica V03,Medicamentos,Vacunas,Div. Salud Animal,95.00,61.75,Si
+19,VetMax Antibiotico B20,Medicamentos,Antibioticos,Div. Salud Animal,150.00,97.50,Si
+20,NutriGan Vitamina Calcio VC1,Medicamentos,Vitaminas,Div. Salud Animal,70.00,45.50,Si
+21,LerioTech Filtro Aceite F101,Repuestos,Filtros,Div. Repuestos y Componentes,45.00,27.00,Si
+22,LerioTech Aceite Hidraulico AH2,Repuestos,Aceites,Div. Repuestos y Componentes,180.00,108.00,Si
+23,AgroPro Correa Distribucion C30,Repuestos,Correas,Div. Repuestos y Componentes,95.00,57.00,Si
+24,RuralMax Cuchilla Cosechadora K12,Repuestos,Cuchillas,Div. Repuestos y Componentes,220.00,132.00,Si
+25,TecnoCampo Rodamiento R80,Repuestos,Rodamientos,Div. Repuestos y Componentes,68.00,40.80,Si
+26,LerioTech Sensor Temperatura S15,Repuestos,Sensores,Div. Repuestos y Componentes,340.00,204.00,Si
+27,AgroPro Bomba Hidraulica B22,Repuestos,Bombas,Div. Repuestos y Componentes,850.00,510.00,Si
+28,RuralMax Disco Sembradora DS3,Repuestos,Discos,Div. Repuestos y Componentes,120.00,72.00,Si
+29,TecnoCampo Filtro Aire FA2,Repuestos,Filtros,Div. Repuestos y Componentes,85.00,51.00,Si
+30,LerioTech Aceite Motor AM5,Repuestos,Aceites,Div. Repuestos y Componentes,240.00,144.00,Si
+31,Capacitacion Manejo Tractores Basico,Capacitaciones,Presencial,Div. Capacitacion Internacional,850.00,510.00,Si
+32,Capacitacion Ordeno Mecanico Online,Capacitaciones,Online,Div. Capacitacion Internacional,450.00,270.00,Si
+33,Certificacion Sanidad Animal,Capacitaciones,Certificacion,Div. Capacitacion Internacional,1800.00,1080.00,Si
+34,Capacitacion Nutricion Bovina Avanzada,Capacitaciones,Semipresencial,Div. Capacitacion Internacional,1200.00,720.00,Si
+35,Capacitacion Reproduccion Bovina,Capacitaciones,Presencial,Div. Capacitacion Internacional,950.00,570.00,Si
+36,Capacitacion Feedlot Intensivo,Capacitaciones,Presencial,Div. Capacitacion Internacional,1500.00,900.00,Si
+37,Capacitacion Bienestar Animal,Capacitaciones,Online,Div. Capacitacion Internacional,600.00,360.00,Si
+38,Certificacion Internacional Maquinaria,Capacitaciones,Certificacion,Div. Capacitacion Internacional,3500.00,2100.00,Si
+39,Capacitacion A Medida Empresas,Capacitaciones,A Medida,Div. Capacitacion Internacional,4800.00,2880.00,Si
+40,Capacitacion Gestion Ganadera,Capacitaciones,Semipresencial,Div. Capacitacion Internacional,1400.00,840.00,Si
+41,NutriGan Alimento Balanceado 25kg,Insumos,Alimentos Balanceados,Div. Insumos Ganaderos,120.00,72.00,Si
+42,NutriGan Sales Minerales 10kg,Insumos,Salas Minerales,Div. Insumos Ganaderos,65.00,39.00,Si
+43,BioVet Semilla Pastura 20kg,Insumos,Semillas,Div. Insumos Ganaderos,340.00,204.00,Si
+44,RuralMax Alambre Cerco 100m,Insumos,Alambres,Div. Insumos Ganaderos,220.00,132.00,Si
+45,TecnoCampo Comedero Metalico,Insumos,Comederos,Div. Insumos Ganaderos,580.00,348.00,Si
+46,LerioTech Servicio Mantenimiento Anual,Servicios,Mantenimiento,Div. Servicios Tecnicos,2800.00,1680.00,Si
+47,AgroPro Reparacion In-Situ Maquinaria,Servicios,Reparacion,Div. Servicios Tecnicos,1500.00,900.00,Si
+48,BioVet Consultoria Nutricional,Servicios,Consultoria,Div. Servicios Tecnicos,3500.00,2100.00,Si
+49,LerioTech Instalacion Ordenadora,Servicios,Instalacion,Div. Servicios Tecnicos,4200.00,2520.00,Si
+50,GanadoPlus Auditoria Ganadera Integral,Servicios,Auditoria,Div. Servicios Tecnicos,8500.00,5100.00,Si

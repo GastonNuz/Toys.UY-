@@ -1,0 +1,16 @@
+InstructorID,Nombre,Especialidad,SucursalID,AniosExperiencia
+1,Carlos Gomez,Maquinaria Agricola,1,15
+2,Maria Perez,Sanidad Animal,2,12
+3,Juan Rodriguez,Nutricion Bovina,3,18
+4,Ana Fernandez,Reproduccion,4,10
+5,Luis Lopez,Bienestar Animal,5,8
+6,Sofia Martinez,Manejo de Pasturas,6,14
+7,Pedro Garcia,Ordeno,7,20
+8,Lucia Sanchez,Feedlot,8,11
+9,Diego Romero,Maquinaria Agricola,12,16
+10,Carmen Sosa,Sanidad Animal,15,9
+11,Jorge Torres,Nutricion Bovina,17,22
+12,Elena Ramirez,Reproduccion,18,13
+13,Pablo Flores,Bienestar Animal,21,7
+14,Laura Acosta,Manejo de Pasturas,4,19
+15,Andres Vargas,Ordeno,7,10

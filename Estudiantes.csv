@@ -1,0 +1,41 @@
+EstudianteID,Nombre,DNI,Edad,Genero,ClienteID,Pais,FechaIngreso
+1,Mateo Gomez,25412001,34,M,1,Argentina,2022-03-15
+2,Valentina Perez,26854002,28,F,1,Argentina,2022-08-22
+3,Santiago Rodriguez,27956003,41,M,2,Argentina,2022-01-10
+4,Isabella Fernandez,28341004,26,F,2,Argentina,2023-05-18
+5,Sebastian Lopez,29765005,38,M,3,Argentina,2023-02-14
+6,Camila Martinez,30124006,31,F,3,Argentina,2023-09-07
+7,Alejandro Garcia,31248007,45,M,4,Brasil,2022-06-03
+8,Mariana Sanchez,32567008,29,F,4,Brasil,2023-11-20
+9,Daniel Romero,33892009,36,M,5,Brasil,2022-04-12
+10,Gabriela Sosa,34158010,27,F,5,Brasil,2023-07-25
+11,Nicolas Torres,35674011,33,M,6,Chile,2022-10-09
+12,Daniela Ramirez,36981012,30,F,6,Chile,2023-03-14
+13,Samuel Flores,37294013,42,M,7,Uruguay,2022-12-01
+14,Sofia Acosta,38562014,25,F,7,Uruguay,2024-01-20
+15,Emiliano Vargas,39874015,39,M,8,Peru,2023-04-05
+16,Renata Silva,40123016,28,F,8,Peru,2023-08-11
+17,Tomas Castro,41258017,37,M,9,Colombia,2022-07-18
+18,Juliana Rojas,42398018,32,F,9,Colombia,2023-10-22
+19,Martin Medina,43567019,44,M,10,Mexico,2022-09-14
+20,Antonella Herrera,44782020,26,F,10,Mexico,2023-12-06
+21,Mateo Gomez,45897021,35,M,11,Ecuador,2023-01-28
+22,Valentina Perez,46123022,29,F,11,Ecuador,2023-06-15
+23,Santiago Rodriguez,47348023,40,M,12,Costa Rica,2022-11-09
+24,Isabella Fernandez,48569024,27,F,12,Costa Rica,2024-02-18
+25,Sebastian Lopez,49785025,38,M,13,Argentina,2023-05-03
+26,Camila Martinez,50142026,30,F,13,Argentina,2023-09-19
+27,Alejandro Garcia,51367027,43,M,14,Argentina,2022-04-22
+28,Mariana Sanchez,52589028,28,F,14,Argentina,2024-01-08
+29,Daniel Romero,53713029,36,M,15,Argentina,2023-07-12
+30,Gabriela Sosa,54938030,26,F,15,Argentina,2023-11-27
+31,Nicolas Torres,55142031,33,M,16,Brasil,2022-05-18
+32,Daniela Ramirez,56367032,31,F,16,Brasil,2024-03-09
+33,Samuel Flores,57592033,42,M,17,Brasil,2023-02-04
+34,Sofia Acosta,58713034,25,F,17,Brasil,2024-04-15
+35,Emiliano Vargas,59938035,39,M,20,Peru,2023-10-21
+36,Renata Silva,60142036,29,F,20,Peru,2023-06-08
+37,Tomas Castro,61367037,37,M,22,Colombia,2022-08-14
+38,Juliana Rojas,62589038,32,F,22,Colombia,2024-01-30
+39,Martin Medina,63713039,45,M,23,Mexico,2023-03-25
+40,Antonella Herrera,64938040,27,F,23,Mexico,2023-12-12

@@ -1,0 +1,21 @@
+CursoID,NombreCurso,Categoria,Nivel,Modalidad,DuracionHoras,InstructorID
+1,Manejo de Tractores Nivel Basico,Maquinaria,Basico,Presencial,40,1
+2,Manejo de Tractores Nivel Avanzado,Maquinaria,Avanzado,Presencial,60,9
+3,Mantenimiento de Maquinaria Nivel Basico,Maquinaria,Basico,Presencial,32,1
+4,Ordeno Mecanico Nivel Basico,Maquinaria,Basico,Presencial,24,7
+5,Ordeno Mecanico Nivel Certificacion,Maquinaria,Certificacion,Semipresencial,80,15
+6,Sanidad Animal Nivel Basico,Sanidad,Basico,Online,24,2
+7,Sanidad Animal Nivel Intermedio,Sanidad,Intermedio,Semipresencial,40,10
+8,Prevencion de Enfermedades Nivel Certificacion,Sanidad,Certificacion,Presencial,80,2
+9,Nutricion del Ganado Nivel Basico,Nutricion,Basico,Online,16,3
+10,Nutricion del Ganado Nivel Avanzado,Nutricion,Avanzado,Semipresencial,60,11
+11,Nutricion del Ganado Nivel Certificacion,Nutricion,Certificacion,Presencial,80,3
+12,Reproduccion Bovina Nivel Basico,Reproduccion,Basico,Presencial,32,4
+13,Inseminacion Artificial Nivel Intermedio,Reproduccion,Intermedio,Presencial,48,12
+14,Reproduccion Bovina Nivel Avanzado,Reproduccion,Avanzado,Presencial,60,4
+15,Bienestar Animal Nivel Basico,Bienestar,Basico,Online,16,5
+16,Bienestar Animal Nivel Certificacion,Bienestar,Certificacion,Semipresencial,60,13
+17,Manejo de Feedlot Nivel Intermedio,Gestion,Intermedio,Presencial,40,8
+18,Manejo de Pasturas Nivel Basico,Gestion,Basico,Presencial,24,6
+19,Manejo de Pasturas Nivel Avanzado,Gestion,Avanzado,Presencial,48,14
+20,Gestion Ganadera Nivel Certificacion,Gestion,Certificacion,Semipresencial,80,6

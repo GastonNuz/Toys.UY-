@@ -1,0 +1,41 @@
+ClienteID,TipoCliente,Pais,FechaAlta,FechaUltimaCompra,FechaBaja,MotivoBaja,EstadoActual,MesesInactivo
+1,Empresa,Argentina,2021-03-15,2026-07-15,,,Activo,3
+2,Empresa,Argentina,2021-05-22,2025-06-15,,,Activo,16
+3,Empresa,Argentina,2022-01-10,2024-05-27,,,Activo,29
+4,Empresa,Brasil,2021-08-04,2026-08-20,,,Activo,2
+5,Empresa,Brasil,2022-02-18,2025-02-21,,,Activo,20
+6,Empresa,Chile,2021-11-07,2024-07-09,,,Activo,27
+7,Empresa,Uruguay,2022-06-12,2026-09-08,,,Activo,1
+8,Empresa,Peru,2023-01-25,2024-04-22,,,Activo,30
+9,Empresa,Colombia,2022-09-30,2026-10-05,,,Activo,0
+10,Empresa,Mexico,2021-04-19,2025-04-19,,,Activo,18
+11,Empresa,Ecuador,2023-03-14,2026-10-22,,,Activo,0
+12,Empresa,Costa Rica,2022-07-08,2025-05-17,,,Activo,17
+13,Pyme,Argentina,2022-04-12,2025-10-15,,,Activo,12
+14,Pyme,Argentina,2023-02-08,2025-11-04,,,Activo,11
+15,Pyme,Argentina,2022-08-21,2025-11-19,,,Activo,11
+16,Pyme,Brasil,2023-05-17,2025-12-03,,,Activo,10
+17,Pyme,Brasil,2022-11-03,2025-12-18,,,Activo,10
+18,Pyme,Chile,2023-06-29,2024-06-25,2025-01-15,Competencia,Churn,28
+19,Pyme,Uruguay,2022-03-11,2026-01-08,,,Activo,9
+20,Pyme,Peru,2023-09-04,2026-02-04,,,Activo,8
+21,Pyme,Peru,2024-01-22,,,Sin compras registradas,Churn,33
+22,Pyme,Colombia,2023-10-15,2026-03-11,,,Activo,7
+23,Pyme,Mexico,2022-12-05,2026-04-06,,,Activo,6
+24,Pyme,Panama,2023-07-19,2024-08-22,2025-02-20,Precio,Churn,26
+25,Pyme,Ecuador,2024-02-14,2026-05-13,,,Activo,5
+26,Pyme,Paraguay,2023-11-08,2026-06-02,,,Activo,4
+27,Pyme,Bolivia,2022-10-26,,,Sin compras registradas,Churn,48
+28,Emprendedor,Argentina,2023-04-10,,,Sin compras registradas,Churn,42
+29,Emprendedor,Argentina,2024-01-15,,,Sin compras registradas,Churn,33
+30,Emprendedor,Brasil,2023-08-22,,,Sin compras registradas,Churn,38
+31,Emprendedor,Uruguay,2024-03-06,,,Sin compras registradas,Churn,31
+32,Emprendedor,Peru,2023-06-18,2024-07-12,2025-01-10,Insatisfaccion,Churn,27
+33,Emprendedor,Chile,2024-05-27,,,Sin compras registradas,Churn,29
+34,Emprendedor,Mexico,2023-12-11,,,Sin compras registradas,Churn,34
+35,Emprendedor,Colombia,2024-02-29,,,Sin compras registradas,Churn,32
+36,Gobierno,Argentina,2021-07-14,,,Sin compras registradas,Churn,63
+37,Gobierno,Argentina,2021-09-08,,,Sin compras registradas,Churn,61
+38,Gobierno,Brasil,2022-01-30,,,Sin compras registradas,Churn,57
+39,Gobierno,Chile,2022-05-19,,,Sin compras registradas,Churn,53
+40,Gobierno,Colombia,2023-03-25,,,Sin compras registradas,Churn,43
